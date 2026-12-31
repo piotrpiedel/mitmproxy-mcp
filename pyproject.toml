@@ -48,7 +48,7 @@ dev = [
 ]
 
 [project.scripts]
-mitmproxy-mcp = "mitmproxy_mcp.core.server:start"
+mitmproxy-mcp = "mitmproxy_mcp.fork.server:start"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
